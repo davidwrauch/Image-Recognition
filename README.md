@@ -1,0 +1,1 @@
+Using kaggle's butterfly image library, compare Convolutional Neural Network (CNN), Random Forest, and Support Vector Machine algorithms to find which has best accuracyto predict butterfly species. Model built in r using Keras3 Python Integration. CNN vastly outperformed the others, with a 99% accuracy compared to RF's 26% and SVM's 21%. 
